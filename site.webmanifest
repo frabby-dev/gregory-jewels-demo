@@ -1,0 +1,12 @@
+{
+  "name": "Gregory Jewels",
+  "short_name": "Gregory Jewels",
+  "lang": "it",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#12100C",
+  "theme_color": "#12100C",
+  "icons": [
+    { "src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}

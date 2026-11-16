@@ -1,0 +1,19 @@
+/* Banner cookie + blocco legale nel footer (palette Cinema) */
+:root{--cc-ink:#12100C;--cc-white:#fff;--cc-gold:#D4AF37}
+.todo{background:#fff3cd;color:#0F0F0F;padding:0 4px}
+.foot-legal{flex-basis:100%;display:flex;flex-direction:column;gap:6px;margin-top:8px;font-size:.72rem;letter-spacing:.04em;line-height:1.6;opacity:.8}
+.foot-legal address{font-style:normal}
+.foot-legal button{all:unset;cursor:pointer;text-decoration:underline}
+.foot-legal button:focus-visible,.cc :focus-visible{outline:2px solid var(--cc-gold);outline-offset:3px}
+.cc{position:fixed;left:16px;right:16px;bottom:calc(var(--bar-h,0px) + 16px);z-index:100;max-width:640px;margin:0 auto;background:var(--cc-ink);color:var(--cc-white);padding:22px 24px;border:1px solid var(--cc-gold);font-family:'Montserrat',system-ui,sans-serif;font-weight:300;font-size:.82rem;line-height:1.6}
+.cc[hidden]{display:none}
+.cc p{margin:0 0 16px}
+.cc a{color:var(--cc-gold)}
+.cc-actions{display:flex;flex-wrap:wrap;gap:10px}
+.cc button{font:inherit;font-weight:500;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;padding:12px 22px;border-radius:999px;border:1px solid var(--cc-gold);cursor:pointer;background:transparent;color:var(--cc-white)}
+.cc button[data-cc="accept"]{background:var(--cc-gold);color:#0F0F0F}
+/* Testo scritto nell'admin (pagine legali): segnaposto evidenziati e tabelle */
+.read mark{background:#fff3cd;color:#0F0F0F;padding:0 4px}
+.read table{width:100%;border-collapse:collapse;font-size:.85rem;margin:16px 0}
+.read th,.read td{text-align:left;padding:10px 12px;border-bottom:1px solid rgb(233 225 209 / .18);vertical-align:top}
+.read h2{font-family:var(--font-serif);font-size:1.6rem;margin:2.5rem 0 .5rem}

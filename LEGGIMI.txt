@@ -1,0 +1,12 @@
+GREGORY JEWELS — VERSIONE DIMOSTRATIVA (solo HTML)
+
+Come si usa
+- Apri index.html (doppio clic): si apre il sito in italiano. In alto a destra puoi passare a inglese e tedesco.
+- Funziona anche caricando l'intera cartella su qualsiasi hosting statico (Netlify, GitHub Pages, un server web qualsiasi): non serve nessun database né programma.
+
+Cosa è e cosa no
+- E' una copia statica del sito, con i contenuti di esempio (pagine, collezioni, journal, foto).
+- Il modulo «Richiedi un preventivo» non invia nulla (in demo mostra solo un avviso).
+- Calendario Google, Trustpilot e reCAPTCHA non sono collegati.
+- Le pagine hanno «noindex»: non vanno online come sito vero.
+- Per vedere il video del hero a scroll usa Chrome, Edge o Safari su un computer (lo scroll guida il video).
