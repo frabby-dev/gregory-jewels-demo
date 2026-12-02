@@ -7,6 +7,18 @@
   status = 302
   force = true
 
+[[redirects]]
+  from = "/index.html"
+  to = "/it/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/*/index.html"
+  to = "/:splat/"
+  status = 301
+  force = true
+
 [[headers]]
   for = "/*"
   [headers.values]

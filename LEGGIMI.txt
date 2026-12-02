@@ -9,3 +9,4 @@ Note
 - Il modulo preventivo e il calendario non ci sono piu': preventivi e consulenze si richiedono via email (info@gregoryjewels.com).
 - La pagina Recensioni esiste ma e' nascosta (noindex, nessun link, fuori dalla sitemap) finche' Trustpilot non e' collegato.
 - Per vedere il video del hero a scroll usa Chrome, Edge o Safari su un computer.
+- I link interni sono nella forma pulita (es. maison/ invece di maison/index.html): il sito va aperto da un server (Netlify o un server locale), non con doppio clic sui file.
