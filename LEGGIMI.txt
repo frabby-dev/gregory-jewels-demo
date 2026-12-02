@@ -1,8 +1,9 @@
 GREGORY JEWELS — SITO STATICO (solo HTML)
 
-Pubblicazione su Netlify
-- Collega il repository (o trascina la cartella) su Netlify: nessun comando di build, cartella da pubblicare "." (gia' indicato in netlify.toml).
-- Aggiungi il dominio www.gregoryjewels.com in Site configuration > Domain management e imposta i record DNS indicati da Netlify.
+Pubblicazione su Cloudflare Pages
+- Collega il repository (o carica lo zip) su Cloudflare Pages: nessun comando di build, cartella di output "/" (la radice).
+- Aggiungi il dominio www.gregoryjewels.com in Custom domains. Per la posta su IONOS NON toccare i record MX.
+- File che Cloudflare legge dalla radice: _redirects (la home porta a /it/), _headers (sicurezza e cache), 404.html.
 - Sitemap: https://www.gregoryjewels.com/sitemap.xml (da inviare a Google Search Console).
 
 Note
