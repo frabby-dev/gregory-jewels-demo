@@ -41,18 +41,17 @@
     function go() {
       if (started) return;
       started = true;
-      clearTimeout(give);
-      video.addEventListener('playing', function () { hero.classList.add('is-live'); }, { once: true });
+      video.addEventListener('playing', function () { clearTimeout(give); hero.classList.add('is-live'); }, { once: true });
       var play = video.play();
       if (play && play.catch) play.catch(stop);                 // autoplay negato
     }
     video.muted = true;
     video.playsInline = true;
     video.preload = 'auto';
-    video.addEventListener('canplaythrough', go, { once: true });
     video.addEventListener('error', stop, { once: true });
-    give = setTimeout(function () { if (!started) stop(); }, 8000);   // rete lenta: meglio non far comparire il video a metà lettura
+    give = setTimeout(stop, 8000);             // rete lenta: meglio non far comparire il video a metà lettura
     video.src = MOBILE;
+    go();   // subito: Safari su iPhone non scarica il video finché non si chiede play(), quindi non aspettare canplaythrough
   }
 
   /* ---------------------------------------------------------------- desktop: il video segue lo scroll */
